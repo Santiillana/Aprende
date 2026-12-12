@@ -1,3 +1,4 @@
+import { RECIPES } from '../scene/recipes.js';
 import { Stage } from '../scene/stage.js';
 
 // Piezas comunes de las pantallas. El texto entra con textContent: el JSON nunca es HTML.
@@ -11,11 +12,12 @@ export function el(tag, className, text) {
 // Crea un renderer { render(pantalla, ctx), destroy() }. `body` agrega lo propio de cada tipo.
 export function createRenderer(body) {
   let root = null;
+  let cleanup = null;
   return {
     render(screen, ctx) {
       this.destroy();
       root = el('article', 'card stack');
-      body?.(root, screen, ctx);
+      cleanup = body?.(root, screen, ctx) ?? null;
       const step = screen.steps?.[ctx.step];
       if (step) {
         const text = el('p', 'lesson__text', step.text);
@@ -25,15 +27,21 @@ export function createRenderer(body) {
       ctx.el.append(root);
     },
     destroy() {
+      cleanup?.();
+      cleanup = null;
       root?.remove();
       root = null;
     },
   };
 }
 
-// Dibuja la escena; si no se puede cargar, queda su texto alternativo.
-export function sceneHolder(root, screen) {
-  if (!screen.scene) return;
+// Dibuja la escena y señala el actor del sub-paso; si falla, queda el texto alternativo.
+export function sceneHolder(root, screen, ctx) {
+  if (!screen.scene) return undefined;
   const holder = root.appendChild(el('div'));
-  Stage.mount(holder, screen.scene).catch(() => holder.append(el('p', 'notice', `Escena: ${screen.alt}`)));
+  const focus = screen.steps?.[ctx?.step]?.focus;
+  Stage.mount(holder, screen.scene)
+    .then((stage) => focus && RECIPES.focusArrow(stage, { target: focus }))
+    .catch(() => holder.append(el('p', 'notice', `Escena: ${screen.alt}`)));
+  return undefined;
 }

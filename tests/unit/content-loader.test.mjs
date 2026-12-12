@@ -18,7 +18,7 @@ test('carga el juego y la lección de ejemplo', async () => {
   const game = await loader.loadGame('pseint');
   assert.equal(game.levels[0].name, 'La Bodega');
   const lesson = await loader.loadLesson(game.levels[0].lessons[0]);
-  assert.equal(lesson.screens.length, 5);
+  assert.equal(lesson.screens.length, 6);
   assert.ok(await loader.loadScene('pseint', lesson.screens[1].scene));
   assert.ok(await loader.loadExercise(lesson.screens[2].exerciseId));
 });

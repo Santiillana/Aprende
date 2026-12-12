@@ -66,6 +66,31 @@
       ]
     },
     {
+      "id": "s06",
+      "type": "code",
+      "act": "solucion",
+      "title": "Así lo escribe PSeInt",
+      "scene": "bodega-casillero-vacio",
+      "alt": "Un casillero con la etiqueta precio.",
+      "code": [
+        "Algoritmo Precio",
+        "Definir precio Como Entero",
+        "precio <- 3500",
+        "Escribir precio",
+        "precio <- 4000",
+        "Escribir precio",
+        "FinAlgoritmo"
+      ],
+      "traceId": "pseint.l02.demo",
+      "newTerms": [],
+      "steps": [
+        {
+          "text": "Abre «Ver por dentro» y avanza paso a paso.",
+          "focus": "casillero1"
+        }
+      ]
+    },
+    {
       "id": "s05",
       "type": "recap",
       "act": "cierre",

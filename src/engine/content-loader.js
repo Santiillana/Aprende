@@ -85,7 +85,9 @@ export function createContentLoader({ baseUrl = 'content/', fetchFn = (url) => f
       misconceptions: misconceptions.items, npcs: npcs.items };
   }
 
-  return { loadLesson, loadExercise, loadScene, loadGame, clearCache: () => cache.clear() };
+  const loadTrace = (gameId, traceId) => loadById(gameId, 'traces', traceId);
+
+  return { loadTrace, loadLesson, loadExercise, loadScene, loadGame, clearCache: () => cache.clear() };
 }
 
-export const { loadLesson, loadExercise, loadScene, loadGame } = createContentLoader();
+export const { loadTrace, loadLesson, loadExercise, loadScene, loadGame } = createContentLoader();

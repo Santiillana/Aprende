@@ -12,6 +12,7 @@ const INTERACTIVE = 'button, a, input, textarea, select, summary';
 async function mount(host, lessonId, { mode, screen, onExit, load = loadLesson } = {}) {
   const lesson = await load(lessonId);
   const { screens } = lesson;
+  const themeBefore = document.documentElement.getAttribute('data-theme');
   if (mode === 'projection') applyTheme('projection');
   let position = { screen: clampScreen(screens, screen ?? savedScreen(lessonId)), step: 0 };
   let renderer = null;
@@ -70,6 +71,9 @@ async function mount(host, lessonId, { mode, screen, onExit, load = loadLesson }
     document.removeEventListener('keydown', onKey);
     renderer?.destroy();
     view.remove();
+    if (mode !== 'projection') return;
+    if (themeBefore) applyTheme(themeBefore);
+    else document.documentElement.removeAttribute('data-theme');
   }
 
   document.addEventListener('keydown', onKey);

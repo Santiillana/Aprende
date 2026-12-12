@@ -32,7 +32,6 @@ const load = async (file) => (await fetch(`content/games/pseint/${file}`)).json(
 const host = document.querySelector('#trace');
 const conductor = createConductor();
 const scene = createStage(host, await load('scenes/bodega-casillero-vacio.json'));
-scene.all().find((a) => a.id === 'casillero1').label = 'precio';
 for (const instrument of [stageValues(scene), narration(host), memory(host), consoleView(host)]) {
   conductor.attach(instrument);
 }

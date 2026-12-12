@@ -5,7 +5,7 @@
   "actors": [
     {
       "id": "casillero1",
-      "type": "casillero",
+      "type": "casillero", "label": "precio",
       "x": 2,
       "y": 2
     },

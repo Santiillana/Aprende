@@ -59,4 +59,4 @@ Los contratos públicos de cada módulo viven en `docs/CONTRACTS.md`. Un contrat
 
 ## Estado de los módulos
 
-M00 Fundación del repositorio: **hecho**. M01 Sistema de diseño: **hecho**. M02 a M21: pendientes (ver CONTRACTS.md).
+M00 Fundación del repositorio: **hecho**. M01 Sistema de diseño: **hecho**. M02, M03: **hechos**. M04, M05: **parciales** (ver «Falta» en CONTRACTS.md). M06 a M21: pendientes.

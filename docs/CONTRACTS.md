@@ -8,9 +8,11 @@ Un contrato es lo que un módulo promete a los demás. Si cambia, se anota en `D
 | --- | --- | --- |
 | M00 | Fundación del repositorio | Hecho |
 | M01 | Sistema de diseño | Hecho |
-| M02 | Núcleo de la aplicación | Pendiente |
-| M03 | Contenido y esquemas | Pendiente |
-| M04 a M21 | Resto del plan | Pendiente |
+| M02 | Núcleo de la aplicación | Hecho |
+| M03 | Contenido y esquemas | Hecho |
+| M04 | Motor de lecciones | Parcial |
+| M05 | Escena y orquesta | Parcial |
+| M06 a M21 | Resto del plan | Pendiente |
 
 ## M00 — Fundación del repositorio
 
@@ -126,3 +128,25 @@ Atkinson Hyperlegible (texto) y JetBrains Mono (código), subconjunto latino, en
 - **Fuentes solo latinas:** cubren todo el español y pesan unos 77 KB entre las cuatro.
 - **`styleguide.html` en la raíz**, por eso `build-site.js` lo publica; los `README.md` de carpetas no se publican.
 - **El tema elegido no se guarda aquí**; se guarda en M02 con el resto de ajustes.
+
+## M02 — Núcleo
+
+Detalle en `docs/contracts/core.md`.
+
+## M03 — Contenido
+
+`loadLesson(id)`, `loadGame(id)`, `loadExercise(id)`, `loadScene(juego, id)` desde `src/engine/index.js`. Validador: `npm run validate`.
+
+## M04 — Motor de lecciones
+
+- `await LessonRunner.mount(el, lessonId, { mode, screen, onExit })` devuelve `{ next, back, goTo, destroy }`.
+- `registerScreenType(tipo, factory)`: `factory()` devuelve `{ render(pantalla, ctx), destroy() }`.
+- Falta: avisos del validador en la vista previa, prueba de humo en navegador, prueba en televisor.
+
+## M05 — Escena y orquesta
+
+- `await Stage.mount(el, sceneId, { gameId })`; `RECIPES[nombre](stage, parámetros)` devuelve una promesa.
+- `createConductor()`: `load(trace)`, `attach({ id, render, reset })`, `play`, `pause`, `step`, `back`, `seek`, `setSpeed`.
+- Un casillero recibe el valor de la variable que coincide con su `label`.
+- Las pantallas `code` con `traceId` muestran «Ver por dentro». `loadTrace(juego, id)` carga el trace.
+- Falta: que las lecciones pidan recetas (cambia el formato), prueba en celular.

@@ -53,9 +53,11 @@
               "variable",
               "input",
               "output",
-              "process",
-              "decision",
-              "loop"
+              "operation",
+              "condition",
+              "loop",
+              "list",
+              "function"
             ]
           },
           "misconceptions": {

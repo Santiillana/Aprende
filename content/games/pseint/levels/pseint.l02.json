@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "pseint.l02",
+  "name": "La Bodega",
+  "lessons": [
+    "pseint.l02.variables"
+  ],
+  "challenges": [],
+  "boss": null,
+  "passport": null,
+  "assumes": [
+    "algorithm"
+  ]
+}

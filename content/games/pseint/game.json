@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "pseint",
+  "title": "Ciudad Algoritmo",
+  "levels": [
+    "pseint.l02"
+  ],
+  "files": {
+    "profile": "profile.json",
+    "concepts": "concepts.json",
+    "misconceptions": "misconceptions.json",
+    "npcs": "npcs.json"
+  }
+}

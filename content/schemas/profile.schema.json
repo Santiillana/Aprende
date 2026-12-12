@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "profile.schema.json",
+  "title": "Perfil de PSeInt",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "definirObligatorio",
+    "primerIndice",
+    "asignacion"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "definirObligatorio": {
+      "type": "boolean"
+    },
+    "primerIndice": {
+      "enum": [
+        0,
+        1
+      ]
+    },
+    "asignacion": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "<-",
+          ":=",
+          "="
+        ]
+      },
+      "minItems": 1
+    },
+    "puntoYComaObligatorio": {
+      "type": "boolean"
+    }
+  }
+}

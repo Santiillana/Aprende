@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "definirObligatorio": true,
+  "primerIndice": 1,
+  "asignacion": [
+    "<-"
+  ],
+  "puntoYComaObligatorio": false
+}

@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "bodega-casillero-vacio",
+  "alt": "Un casillero vacío con una etiqueta, en la bodega.",
+  "actors": [
+    {
+      "id": "casillero1",
+      "type": "casillero",
+      "x": 2,
+      "y": 2
+    },
+    {
+      "id": "etiqueta1",
+      "type": "etiqueta",
+      "x": 2,
+      "y": 1,
+      "label": "precio"
+    }
+  ]
+}

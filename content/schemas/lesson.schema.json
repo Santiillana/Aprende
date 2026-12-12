@@ -1,0 +1,72 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "lesson.schema.json",
+  "title": "Lección",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "id",
+    "title",
+    "level",
+    "concepts",
+    "requires",
+    "misconception",
+    "estimatedMinutes",
+    "screens"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z]+\\.(l\\d{2}[ab]?|final)\\.[a-z0-9-]+$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "level": {
+      "type": [
+        "integer",
+        "string"
+      ]
+    },
+    "concepts": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+      },
+      "minItems": 1
+    },
+    "requires": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+      },
+      "minItems": 0
+    },
+    "misconception": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^m\\d{2}$"
+      },
+      "minItems": 1
+    },
+    "estimatedMinutes": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "screens": {
+      "type": "array",
+      "items": {
+        "$ref": "screen.schema.json"
+      },
+      "minItems": 1
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "id": "m01",
+      "text": "Una variable guarda varios valores o recuerda los viejos",
+      "attackedIn": [
+        "Variables"
+      ]
+    },
+    {
+      "id": "m02",
+      "text": "a <- b mueve el valor de b; y <- es una igualdad",
+      "attackedIn": [
+        "Variables",
+        "Operadores"
+      ]
+    },
+    {
+      "id": "m03",
+      "text": "Un casillero nuevo ya trae un cero",
+      "attackedIn": [
+        "Contadores",
+        "Acumuladores"
+      ]
+    },
+    {
+      "id": "m04",
+      "text": "La computadora entiende lo que quise decir",
+      "attackedIn": [
+        "Instrucciones exactas"
+      ]
+    },
+    {
+      "id": "m05",
+      "text": "Mientras vigila la condición todo el tiempo",
+      "attackedIn": [
+        "Mientras"
+      ]
+    },
+    {
+      "id": "m06",
+      "text": "Repetir pregunta antes de empezar",
+      "attackedIn": [
+        "Repetir"
+      ]
+    },
+    {
+      "id": "m07",
+      "text": "Error por uno: el primer índice y la última vuelta",
+      "attackedIn": [
+        "Para",
+        "Vectores"
+      ]
+    },
+    {
+      "id": "m08",
+      "text": "Confundir el índice con el contenido",
+      "attackedIn": [
+        "Índice variable"
+      ]
+    },
+    {
+      "id": "m09",
+      "text": "Usar O como en el habla diaria: mayor que 5 o 10",
+      "attackedIn": [
+        "Y",
+        "O",
+        "NO"
+      ]
+    },
+    {
+      "id": "m10",
+      "text": "Intercambiar con dos asignaciones y perder un valor",
+      "attackedIn": [
+        "Intercambio"
+      ]
+    },
+    {
+      "id": "m11",
+      "text": "Confundir filas con columnas",
+      "attackedIn": [
+        "Matrices"
+      ]
+    }
+  ]
+}

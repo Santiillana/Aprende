@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "pseint.l02.variables",
+  "title": "El casillero de Doña Rosa",
+  "level": 2,
+  "concepts": [
+    "variable"
+  ],
+  "requires": [
+    "algorithm"
+  ],
+  "misconception": [
+    "m01"
+  ],
+  "estimatedMinutes": 3,
+  "screens": [
+    {
+      "id": "s01",
+      "type": "story",
+      "act": "encargo",
+      "title": "Doña Rosa no encuentra sus precios",
+      "newTerms": [],
+      "steps": [
+        {
+          "text": "Anoté el precio del arroz en un papelito. Adivine dónde está el papelito."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "type": "demo",
+      "act": "herramienta",
+      "title": "Un sitio para una sola cosa",
+      "scene": "bodega-casillero-vacio",
+      "alt": "Un casillero vacío con una etiqueta.",
+      "newTerms": [],
+      "steps": [
+        {
+          "text": "Esto es un casillero. Guarda una sola cosa a la vez."
+        },
+        {
+          "text": "Le ponemos una etiqueta para encontrarlo."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "type": "exercise",
+      "act": "ensayo",
+      "title": "¿Qué queda adentro?",
+      "exerciseId": "pseint.l02.predecir-precio",
+      "newTerms": []
+    },
+    {
+      "id": "s04",
+      "type": "concept",
+      "act": "solucion",
+      "title": "Se llama variable",
+      "newTerms": [
+        "variable"
+      ],
+      "steps": [
+        {
+          "text": "A un casillero con nombre que guarda un valor se le llama variable."
+        }
+      ]
+    },
+    {
+      "id": "s05",
+      "type": "recap",
+      "act": "cierre",
+      "title": "Lo que ya sabes",
+      "newTerms": [],
+      "steps": [
+        {
+          "text": "Una variable guarda un solo valor. Cuando entra uno nuevo, el viejo sale."
+        }
+      ]
+    }
+  ]
+}

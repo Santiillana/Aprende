@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "games": [
+    {
+      "id": "pseint",
+      "title": "Ciudad Algoritmo",
+      "competency": "Evaluación de requisitos",
+      "status": "active",
+      "path": "games/pseint/game.json"
+    },
+    {
+      "id": "detective",
+      "title": "El Detective",
+      "competency": "Establecer requisitos",
+      "status": "soon"
+    },
+    {
+      "id": "logistica",
+      "title": "La Oficina de Logística",
+      "competency": "TICs",
+      "status": "soon"
+    },
+    {
+      "id": "tienda",
+      "title": "La Tienda",
+      "competency": "Matemáticas",
+      "status": "soon"
+    },
+    {
+      "id": "dialogos",
+      "title": "La Aventura de Diálogos",
+      "competency": "Comunicación",
+      "status": "soon"
+    }
+  ]
+}

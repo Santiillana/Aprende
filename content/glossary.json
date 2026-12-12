@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "terms": [
+    {
+      "term": "variable",
+      "concept": "variable",
+      "lesson": "pseint.l02.variables"
+    }
+  ]
+}

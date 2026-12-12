@@ -1,0 +1,123 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "screen.schema.json",
+  "title": "Pantalla",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "type",
+    "act",
+    "title",
+    "newTerms"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^s\\d{2}$"
+    },
+    "type": {
+      "enum": [
+        "story",
+        "concept",
+        "demo",
+        "code",
+        "exercise",
+        "recap"
+      ]
+    },
+    "act": {
+      "enum": [
+        "encargo",
+        "herramienta",
+        "ensayo",
+        "tropiezo",
+        "solucion",
+        "cierre"
+      ]
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "scene": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "alt": {
+      "type": "string",
+      "minLength": 1
+    },
+    "steps": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "text"
+        ],
+        "properties": {
+          "text": {
+            "type": "string",
+            "minLength": 1
+          },
+          "focus": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "minItems": 1
+    },
+    "code": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "traceId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "exerciseId": {
+      "type": "string",
+      "pattern": "^[a-z]+\\.(l\\d{2}[ab]?|final)\\.[a-z0-9-]+$"
+    },
+    "newTerms": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 0,
+      "maxItems": 1
+    }
+  },
+  "dependentRequired": {
+    "scene": [
+      "alt"
+    ]
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "type": {
+            "const": "exercise"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "exerciseId"
+        ]
+      },
+      "else": {
+        "required": [
+          "steps"
+        ]
+      }
+    }
+  ]
+}

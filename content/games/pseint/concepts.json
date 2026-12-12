@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "id": "algorithm",
+      "name": "Algoritmo",
+      "analogy": "La receta del tinto",
+      "definition": "Pasos exactos y en orden para lograr algo."
+    },
+    {
+      "id": "variable",
+      "name": "Variable",
+      "analogy": "Un casillero con etiqueta",
+      "definition": "Un espacio con nombre que guarda un solo valor a la vez.",
+      "example": "precio <- 3500",
+      "lesson": "pseint.l02.variables",
+      "color": "variable",
+      "misconceptions": [
+        "m01"
+      ]
+    }
+  ]
+}

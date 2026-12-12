@@ -16,7 +16,7 @@ mkdirSync(out);
 for (const name of PUBLISHED) {
   const from = join(root, name);
   if (!existsSync(from)) continue;
-  cpSync(from, join(out, name), { recursive: true, filter: (src) => !src.endsWith('.gitkeep') });
+  cpSync(from, join(out, name), { recursive: true, filter: (src) => !/(\.gitkeep|README\.md)$/.test(src) });
 }
 
 // Sin Jekyll: GitHub Pages sirve los archivos tal cual.

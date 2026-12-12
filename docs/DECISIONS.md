@@ -35,3 +35,10 @@ Cada decisión grande: fecha, qué se decidió, alternativas y razón. Las decis
 - **Fecha:** 2026-12-12 (M00)
 - **Decisión:** el límite de 300 líneas por archivo y 40 por función (5.3) rige desde ya, pero aún no lo comprueba ningún script.
 - **Razón:** el diseño reparte las revisiones automáticas entre M03 (validador) y M20 (`size-budget`). Mientras tanto se revisa a mano en cada módulo.
+
+## D-006 — Carpetas vacías marcadas con README.md
+
+- **Fecha:** 2026-12-12 (M00)
+- **Decisión:** cada carpeta que aún no tiene archivos lleva un `README.md` corto que dice para qué sirve y qué módulo la llena, en lugar de un `.gitkeep`.
+- **Alternativas:** `.gitkeep` (archivo oculto vacío).
+- **Razón:** Git no guarda carpetas vacías y los archivos ocultos se pierden al subir con arrastrar desde un explorador de archivos. Un README es visible y GitHub lo muestra al entrar a la carpeta. `tools/build-site.js` no lo publica en el sitio.

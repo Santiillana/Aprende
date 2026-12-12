@@ -1,0 +1,43 @@
+/* Barra de progreso: una línea de plano que se rellena de color a medida que avanzas.
+   Se usa el elemento nativo <progress value="3" max="10" aria-label="...">.
+   El tramo pendiente es una línea de trazos; el avanzado es una línea sólida. */
+.progress {
+  display: block;
+  width: 100%;
+  height: 0.75rem;
+  appearance: none;
+  -webkit-appearance: none;
+  border: 0;
+  border-radius: var(--r-sm);
+  background: repeating-linear-gradient(90deg, var(--line) 0 0.5rem, transparent 0.5rem 0.75rem);
+  overflow: hidden;
+}
+
+.progress::-webkit-progress-bar {
+  background: repeating-linear-gradient(90deg, var(--line) 0 0.5rem, transparent 0.5rem 0.75rem);
+}
+
+.progress::-webkit-progress-value {
+  background: var(--tone, var(--accent));
+  border-radius: var(--r-sm);
+  transition: width var(--dur-slow) var(--ease-out);
+}
+
+.progress::-moz-progress-bar {
+  background: var(--tone, var(--accent));
+  border-radius: var(--r-sm);
+}
+
+/* Etiqueta con el avance en palabras: el número también se escribe, no solo se dibuja. */
+.progress-row {
+  display: grid;
+  gap: var(--sp-2);
+}
+
+.progress-row__label {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--sp-3);
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-bold);
+}

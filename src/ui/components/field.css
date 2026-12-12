@@ -1,0 +1,56 @@
+/* Campo de texto con su etiqueta, ayuda y mensaje. La etiqueta SIEMPRE es visible (no solo placeholder).
+   .input--code usa letra monoespaciada, para escribir PSeInt. */
+.field {
+  display: grid;
+  gap: var(--sp-2);
+}
+
+.field__label {
+  font-weight: var(--fw-bold);
+}
+
+.field__help {
+  font-size: var(--fs-xs);
+  color: var(--text-muted);
+}
+
+.input {
+  width: 100%;
+  min-height: var(--target);
+  padding: var(--sp-2) var(--sp-3);
+  color: var(--text);
+  background: var(--surface);
+  border: var(--bw-strong) solid var(--line-strong);
+  border-radius: var(--r-sm);
+}
+
+.input::placeholder {
+  color: var(--text-muted);
+}
+
+.input:hover {
+  border-color: var(--text);
+}
+
+.input--code {
+  font-family: var(--font-mono);
+  font-size: var(--fs-sm);
+}
+
+/* Un campo con algo que corregir: borde punteado de atención, sin rojo ni castigo. */
+.input[aria-invalid='true'] {
+  border-style: dashed;
+  border-color: var(--warn);
+}
+
+.field__error {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--sp-2);
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-bold);
+}
+
+.field__error .icon {
+  color: var(--warn);
+}

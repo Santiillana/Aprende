@@ -1,0 +1,41 @@
+/* Pestañas (patrón WAI-ARIA). El comportamiento de teclado está en tabs.js:
+   flechas izquierda y derecha, Inicio y Fin. */
+.tabs__list {
+  display: flex;
+  gap: var(--sp-1);
+  overflow-x: auto;
+  border-bottom: var(--bw-strong) solid var(--line);
+}
+
+.tabs__tab {
+  flex: none;
+  min-height: var(--target);
+  padding: var(--sp-2) var(--sp-4);
+  margin-bottom: calc(var(--bw-strong) * -1);
+  font-family: inherit;
+  font-size: var(--fs-md);
+  font-weight: var(--fw-bold);
+  color: var(--text-muted);
+  background: transparent;
+  border: 0;
+  border-bottom: var(--sp-1) solid transparent;
+  cursor: pointer;
+}
+
+.tabs__tab:hover {
+  color: var(--text);
+}
+
+/* La pestaña activa se distingue por la línea gruesa de abajo y el color pleno, no solo por el color. */
+.tabs__tab[aria-selected='true'] {
+  color: var(--text);
+  border-bottom-color: var(--accent);
+}
+
+.tabs__panel {
+  padding-top: var(--sp-4);
+}
+
+.tabs__panel[hidden] {
+  display: none;
+}

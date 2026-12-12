@@ -1,0 +1,35 @@
+/* Aviso: un mensaje corto con icono. Nunca usa rojo: aquí no hay castigo (ley 6).
+   Tipos: sin modificador = nota (azul), .notice--ok (hecho), .notice--warn (atención). */
+.notice {
+  --kind: var(--note);
+  --kind-soft: var(--note-soft);
+  display: flex;
+  align-items: flex-start;
+  gap: var(--sp-3);
+  padding: var(--sp-4);
+  color: var(--text);
+  background: var(--kind-soft);
+  border: var(--bw) solid var(--kind);
+  border-inline-start-width: var(--sp-2);
+  border-radius: var(--r-md);
+}
+
+.notice--ok {
+  --kind: var(--ok);
+  --kind-soft: var(--ok-soft);
+}
+
+.notice--warn {
+  --kind: var(--warn);
+  --kind-soft: var(--warn-soft);
+}
+
+.notice > .icon {
+  margin-top: 0.15em;
+  color: var(--kind);
+}
+
+.notice__title {
+  display: block;
+  font-weight: var(--fw-bold);
+}

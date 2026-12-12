@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <!-- Sprite de iconos de Aprende. Se usa así: <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-variable"/></svg>
+       Trazo de 2 px en rejilla de 24 px; el color lo pone el texto que los rodea (currentColor). -->
+
+  <!-- Conceptos de programación -->
+  <symbol id="i-variable" viewBox="0 0 24 24">
+    <rect x="3" y="6" width="18" height="12" rx="2"/>
+    <path d="M7 10h6M7 14h3"/>
+  </symbol>
+  <symbol id="i-input" viewBox="0 0 24 24">
+    <path d="M3 12h11M10 8l4 4-4 4"/>
+    <path d="M14 4h5a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-5"/>
+  </symbol>
+  <symbol id="i-output" viewBox="0 0 24 24">
+    <path d="M21 12H10M17 8l4 4-4 4"/>
+    <path d="M10 4H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h5"/>
+  </symbol>
+  <symbol id="i-operation" viewBox="0 0 24 24">
+    <path d="M12 3v8M8 7h8"/>
+    <path d="M8 16h8M8 20h8"/>
+  </symbol>
+  <symbol id="i-condition" viewBox="0 0 24 24">
+    <path d="M12 3l9 9-9 9-9-9z"/>
+    <path d="M9 12h6"/>
+  </symbol>
+  <symbol id="i-loop" viewBox="0 0 24 24">
+    <path d="M20 12a8 8 0 1 1-2.34-5.66"/>
+    <path d="M20 4v5h-5"/>
+  </symbol>
+  <symbol id="i-list" viewBox="0 0 24 24">
+    <path d="M9 6h12M9 12h12M9 18h12"/>
+    <circle cx="4.5" cy="6" r="1" fill="currentColor" stroke="none"/>
+    <circle cx="4.5" cy="12" r="1" fill="currentColor" stroke="none"/>
+    <circle cx="4.5" cy="18" r="1" fill="currentColor" stroke="none"/>
+  </symbol>
+  <symbol id="i-function" viewBox="0 0 24 24">
+    <path d="M15 4c-2.5 0-3.5 1.2-4 3.5L9.5 17c-.5 2.3-1.5 3-3.5 3"/>
+    <path d="M6.5 11h8"/>
+  </symbol>
+
+  <!-- Interfaz -->
+  <symbol id="i-check" viewBox="0 0 24 24">
+    <path d="M5 12.5l4.5 4.5L19 7.5"/>
+  </symbol>
+  <symbol id="i-close" viewBox="0 0 24 24">
+    <path d="M6 6l12 12M18 6L6 18"/>
+  </symbol>
+  <symbol id="i-hint" viewBox="0 0 24 24">
+    <path d="M9 18h6M10 21h4"/>
+    <path d="M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/>
+  </symbol>
+  <symbol id="i-info" viewBox="0 0 24 24">
+    <circle cx="12" cy="12" r="9"/>
+    <path d="M12 11v6"/>
+    <circle cx="12" cy="7.5" r="1" fill="currentColor" stroke="none"/>
+  </symbol>
+  <symbol id="i-warning" viewBox="0 0 24 24">
+    <path d="M12 3l10 18H2z"/>
+    <path d="M12 10v5"/>
+    <circle cx="12" cy="18" r="1" fill="currentColor" stroke="none"/>
+  </symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24">
+    <rect x="5" y="11" width="14" height="10" rx="2"/>
+    <path d="M8 11V8a4 4 0 0 1 8 0v3"/>
+  </symbol>
+  <symbol id="i-star" viewBox="0 0 24 24">
+    <path d="M12 3l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 16.8 6.6 19.7l1.1-6.1L3.2 9.4l6.1-.8z"/>
+  </symbol>
+  <symbol id="i-play" viewBox="0 0 24 24">
+    <path d="M7 4l13 8-13 8z"/>
+  </symbol>
+  <symbol id="i-replay" viewBox="0 0 24 24">
+    <path d="M4 12a8 8 0 1 0 2.34-5.66"/>
+    <path d="M4 4v5h5"/>
+  </symbol>
+  <symbol id="i-chevron-down" viewBox="0 0 24 24">
+    <path d="M6 9l6 6 6-6"/>
+  </symbol>
+</svg>

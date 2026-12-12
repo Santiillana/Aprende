@@ -1,0 +1,46 @@
+/* Tarjeta: la unidad básica de contenido. Con .tone-* recibe una franja del color del concepto. */
+.card {
+  padding: var(--sp-5);
+  background: var(--surface);
+  border: var(--bw) solid var(--line);
+  border-radius: var(--r-md);
+}
+
+.card > * + * {
+  margin-top: var(--sp-3);
+}
+
+.card--toned {
+  border-inline-start: var(--sp-2) solid var(--tone, var(--line-strong));
+}
+
+/* Tarjeta que se toca entera: el enlace o botón interno ocupa toda la tarjeta. */
+.card--action {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+  cursor: pointer;
+  transition: border-color var(--dur-fast) var(--ease-out);
+}
+
+.card--action:hover {
+  border-color: var(--text);
+}
+
+.card__title {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  font-size: var(--fs-lg);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-tight);
+}
+
+.card__title .icon {
+  color: var(--tone, var(--text-muted));
+}
+
+.card__meta {
+  font-size: var(--fs-xs);
+  color: var(--text-muted);
+}

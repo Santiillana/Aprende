@@ -11,8 +11,9 @@
     "dev": "node tools/dev-server.js",
     "validate": "node tools/validate-content.js",
     "check:imports": "node tools/check-imports.js",
+    "check:contrast": "node tools/check-contrast.js",
     "test": "node --test",
     "build": "node tools/build-site.js",
-    "check": "npm run check:imports && npm run validate && npm test"
+    "check": "npm run check:imports && npm run check:contrast && npm run validate && npm test"
   }
 }

@@ -1,0 +1,46 @@
+/* Código de color de los conceptos: cada concepto de programación tiene SIEMPRE el mismo color
+   y el mismo icono. El color nunca va solo: siempre lo acompañan un icono y una palabra.
+   Las clases .tone-* fijan --tone y --tone-soft; las usan chip, tarjeta y progreso. */
+.tone-variable { --tone: var(--c-variable); --tone-soft: var(--c-variable-soft); }
+.tone-input { --tone: var(--c-input); --tone-soft: var(--c-input-soft); }
+.tone-output { --tone: var(--c-output); --tone-soft: var(--c-output-soft); }
+.tone-operation { --tone: var(--c-operation); --tone-soft: var(--c-operation-soft); }
+.tone-condition { --tone: var(--c-condition); --tone-soft: var(--c-condition-soft); }
+.tone-loop { --tone: var(--c-loop); --tone-soft: var(--c-loop-soft); }
+.tone-list { --tone: var(--c-list); --tone-soft: var(--c-list-soft); }
+.tone-function { --tone: var(--c-function); --tone-soft: var(--c-function-soft); }
+
+/* Chip de concepto: icono + nombre. Sin .tone-* se ve neutro. */
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  min-height: 2rem;
+  padding: var(--sp-1) var(--sp-3);
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-bold);
+  line-height: 1.2;
+  color: var(--text);
+  background: var(--tone-soft, var(--surface-2));
+  border: var(--bw-strong) solid var(--tone, var(--line-strong));
+  border-radius: var(--r-pill);
+}
+
+.chip .icon {
+  width: 1.125rem;
+  height: 1.125rem;
+  color: var(--tone, var(--text-muted));
+}
+
+/* Chip que se toca (por ejemplo, para abrir la definición en el glosario): objetivo de 44 px. */
+.chip--action {
+  min-height: var(--target);
+  padding-inline: var(--sp-4);
+  font-family: inherit;
+  cursor: pointer;
+  transition: background-color var(--dur-fast) var(--ease-out);
+}
+
+.chip--action:hover {
+  background: var(--surface-2);
+}

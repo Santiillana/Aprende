@@ -1,0 +1,49 @@
+/* Panel plegable sobre <details>/<summary>: funciona sin JavaScript y con teclado.
+   La pista (.hint) es un panel con borde punteado: la persona decide si la abre. */
+.panel {
+  background: var(--surface);
+  border: var(--bw) solid var(--line);
+  border-radius: var(--r-md);
+}
+
+.panel > summary {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  min-height: var(--target);
+  padding: var(--sp-2) var(--sp-4);
+  font-weight: var(--fw-bold);
+  cursor: pointer;
+  list-style: none;
+}
+
+.panel > summary::-webkit-details-marker {
+  display: none;
+}
+
+.panel > summary .panel__chevron {
+  margin-inline-start: auto;
+  transition: transform var(--dur-base) var(--ease-out);
+}
+
+.panel[open] > summary .panel__chevron {
+  transform: rotate(180deg);
+}
+
+.panel__content {
+  padding: var(--sp-2) var(--sp-4) var(--sp-4);
+  border-top: var(--bw) dashed var(--line);
+}
+
+.panel__content > * + * {
+  margin-top: var(--sp-3);
+}
+
+.hint {
+  border-style: dashed;
+  border-color: var(--line-strong);
+}
+
+.hint > summary .icon:first-child {
+  color: var(--note);
+}

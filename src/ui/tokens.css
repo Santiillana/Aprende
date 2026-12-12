@@ -1,0 +1,195 @@
+/* Tokens de diseño de Aprende («plano técnico»).
+   Es el ÚNICO archivo donde se escriben colores. Todo lo demás usa var(--nombre).
+   Los colores van en hexadecimal de 6 cifras: tools/check-contrast.js los lee de aquí. */
+
+/* ---------- Tipografía, espacios, formas y movimiento (iguales en todos los temas) ---------- */
+:root {
+  --font-sans: 'Atkinson Hyperlegible', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, 'Cascadia Code', Consolas, monospace;
+
+  --fs-xs: 0.875rem;
+  --fs-sm: 1rem;
+  --fs-md: 1.125rem;
+  --fs-lg: 1.375rem;
+  --fs-xl: 1.75rem;
+  --fs-2xl: 2.25rem;
+  --lh-tight: 1.2;
+  --lh-body: 1.6;
+  --fw-regular: 400;
+  --fw-bold: 700;
+
+  --sp-1: 0.25rem;
+  --sp-2: 0.5rem;
+  --sp-3: 0.75rem;
+  --sp-4: 1rem;
+  --sp-5: 1.5rem;
+  --sp-6: 2rem;
+  --sp-7: 3rem;
+  --sp-8: 4rem;
+
+  --target: 2.75rem; /* 44 px: tamaño mínimo de todo lo que se toca */
+  --measure: 65ch;
+  --page-max: 60rem;
+  --grid-size: 1.5rem;
+
+  --r-sm: 4px;
+  --r-md: 8px;
+  --r-pill: 999px;
+  --bw: 1px;
+  --bw-strong: 2px;
+  --ring: 3px;
+
+  --dur-fast: 120ms;
+  --dur-base: 220ms;
+  --dur-slow: 400ms;
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-in-out: cubic-bezier(0.6, 0, 0.3, 1);
+
+  --z-modal: 100;
+}
+
+/* Ley 7 (todo se mueve por una razón): si la persona pide menos movimiento, no hay animaciones. */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-fast: 0ms;
+    --dur-base: 0ms;
+    --dur-slow: 0ms;
+  }
+}
+
+/* ---------- Tema oscuro: plano técnico (por defecto) ---------- */
+:root,
+[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #0b1b33;
+  --surface: #112847;
+  --surface-2: #1a3862;
+  --line: #2f5080;
+  --line-strong: #7099c9;
+  --grid: #11264a;
+  --text: #eaf2ff;
+  --text-muted: #a8bedd;
+  --accent: #f3f7ff;
+  --accent-hover: #ffffff;
+  --on-accent: #0b1b33;
+  --focus: #ffffff;
+  --overlay: #050d1acc;
+  --shadow: #02081466;
+
+  --c-variable: #ffa24d;
+  --c-variable-soft: #393d48;
+  --c-input: #5db7ff;
+  --c-input-soft: #1e4066;
+  --c-output: #ff73d0;
+  --c-output-soft: #39355e;
+  --c-operation: #4fdc8c;
+  --c-operation-soft: #1c4753;
+  --c-condition: #ffd84d;
+  --c-condition-soft: #394648;
+  --c-loop: #3fe0d0;
+  --c-loop-soft: #19475e;
+  --c-list: #b69cff;
+  --c-list-soft: #2d3c66;
+  --c-function: #ff8a7a;
+  --c-function-soft: #393950;
+
+  --ok: #4fdc8c;
+  --ok-soft: #1c4753;
+  --warn: #ffd84d;
+  --warn-soft: #394648;
+  --note: #9cc4ff;
+  --note-soft: #294366;
+}
+
+/* ---------- Tema claro: papel de plano ---------- */
+[data-theme='light'] {
+  color-scheme: light;
+  --bg: #eaf1f9;
+  --surface: #ffffff;
+  --surface-2: #f3f7fc;
+  --line: #bcd0e6;
+  --line-strong: #5a7ba3;
+  --grid: #d3e1f0;
+  --text: #0b1b33;
+  --text-muted: #3a5379;
+  --accent: #0f2a52;
+  --accent-hover: #1b3f76;
+  --on-accent: #ffffff;
+  --focus: #0b1b33;
+  --overlay: #0b1b33b3;
+  --shadow: #0b1b3326;
+
+  --c-variable: #b8520a;
+  --c-variable-soft: #f6e9df;
+  --c-input: #1665c0;
+  --c-input-soft: #e1ebf7;
+  --c-output: #b5128a;
+  --c-output-soft: #f5e0f0;
+  --c-operation: #12804a;
+  --c-operation-soft: #e0eee7;
+  --c-condition: #8a6a00;
+  --c-condition-soft: #f0ecde;
+  --c-loop: #0b7f88;
+  --c-loop-soft: #dfeef0;
+  --c-list: #6b4bd0;
+  --c-list-soft: #ece8f9;
+  --c-function: #c23b22;
+  --c-function-soft: #f7e6e2;
+
+  --ok: #12804a;
+  --ok-soft: #e0eee7;
+  --warn: #8a6a00;
+  --warn-soft: #f0ecde;
+  --note: #1665c0;
+  --note-soft: #e1ebf7;
+}
+
+/* ---------- Tema proyección: televisor o proyector (más contraste, letra más grande) ---------- */
+[data-theme='projection'] {
+  color-scheme: dark;
+  --bg: #000000;
+  --surface: #0a0f1a;
+  --surface-2: #141c2e;
+  --line: #7f96b8;
+  --line-strong: #c5d5ec;
+  --grid: #0f1624;
+  --text: #ffffff;
+  --text-muted: #d6e2f5;
+  --accent: #ffffff;
+  --accent-hover: #ffe14d;
+  --on-accent: #000000;
+  --focus: #ffe14d;
+  --overlay: #000000e6;
+  --shadow: #00000099;
+
+  --c-variable: #ffa24d;
+  --c-variable-soft: #402f25;
+  --c-input: #6cc0ff;
+  --c-input-soft: #20364c;
+  --c-output: #ff80d8;
+  --c-output-soft: #402844;
+  --c-operation: #5ce89a;
+  --c-operation-soft: #1c3f36;
+  --c-condition: #ffe14d;
+  --c-condition-soft: #403d25;
+  --c-loop: #4df0e0;
+  --c-loop-soft: #194146;
+  --c-list: #c4adff;
+  --c-list-soft: #33324c;
+  --c-function: #ff9a8a;
+  --c-function-soft: #402e33;
+
+  --ok: #5ce89a;
+  --ok-soft: #1c3f36;
+  --warn: #ffe14d;
+  --warn-soft: #403d25;
+  --note: #a8ccff;
+  --note-soft: #2d394c;
+}
+
+/* En proyección todo se ve de lejos: letra base mayor y bordes más gruesos. */
+[data-theme='projection'] {
+  --bw: 2px;
+  --bw-strong: 3px;
+  --ring: 4px;
+}

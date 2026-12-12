@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Guía de estilo de Aprende: colores, tipografía y componentes en los tres temas.">
+  <title>Guía de estilo — Aprende</title>
+  <link rel="stylesheet" href="src/ui/ui.css">
+  <link rel="stylesheet" href="src/ui/styleguide.css">
+  <script type="module" src="src/ui/styleguide.js"></script>
+</head>
+<body>
+  <header class="sg-bar">
+    <div class="sg-bar__inner">
+      <span class="sg-bar__title">Guía de estilo</span>
+      <div class="cluster" role="group" aria-label="Tema de color">
+        <button class="btn" type="button" data-theme-choice="dark" aria-pressed="true">Oscuro</button>
+        <button class="btn" type="button" data-theme-choice="light" aria-pressed="false">Claro</button>
+        <button class="btn" type="button" data-theme-choice="projection" aria-pressed="false">Proyección</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page stack">
+    <h1>Sistema de diseño de Aprende</h1>
+    <p class="muted" id="theme-status" aria-live="polite">Tema actual: Oscuro</p>
+    <p>Todo lo que ves usa los tokens de <code>src/ui/tokens.css</code>. Cambia de tema arriba, o abre esta página con <code>?tema=light</code> o <code>?tema=projection</code>.</p>
+
+    <section class="sg-section" aria-labelledby="s-colores">
+      <h2 id="s-colores">Colores base</h2>
+      <div class="sg-grid">
+        <div class="swatch swatch--bg"><span class="swatch__chip"></span><span class="swatch__name">--bg</span><span>Fondo</span></div>
+        <div class="swatch swatch--surface"><span class="swatch__chip"></span><span class="swatch__name">--surface</span><span>Superficie</span></div>
+        <div class="swatch swatch--surface-2"><span class="swatch__chip"></span><span class="swatch__name">--surface-2</span><span>Superficie 2</span></div>
+        <div class="swatch swatch--line"><span class="swatch__chip"></span><span class="swatch__name">--line</span><span>Línea</span></div>
+        <div class="swatch swatch--line-strong"><span class="swatch__chip"></span><span class="swatch__name">--line-strong</span><span>Línea firme</span></div>
+        <div class="swatch swatch--text"><span class="swatch__chip"></span><span class="swatch__name">--text</span><span>Texto</span></div>
+        <div class="swatch swatch--text-muted"><span class="swatch__chip"></span><span class="swatch__name">--text-muted</span><span>Texto secundario</span></div>
+        <div class="swatch swatch--accent"><span class="swatch__chip"></span><span class="swatch__name">--accent</span><span>Acento</span></div>
+      </div>
+    </section>
+
+    <section class="sg-section" aria-labelledby="s-conceptos">
+      <h2 id="s-conceptos">Código de color de los conceptos</h2>
+      <p>Cada concepto tiene siempre el mismo color, el mismo icono y el mismo nombre. El color nunca va solo.</p>
+      <div class="cluster">
+        <span class="chip tone-variable"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-variable"/></svg>Variable</span>
+        <span class="chip tone-input"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-input"/></svg>Entrada</span>
+        <span class="chip tone-output"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-output"/></svg>Salida</span>
+        <span class="chip tone-operation"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-operation"/></svg>Operación</span>
+        <span class="chip tone-condition"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-condition"/></svg>Condición</span>
+        <span class="chip tone-loop"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-loop"/></svg>Repetición</span>
+        <span class="chip tone-list"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-list"/></svg>Lista</span>
+        <span class="chip tone-function"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-function"/></svg>Función</span>
+      </div>
+    </section>
+
+    <section class="sg-section" aria-labelledby="s-tipografia">
+      <h2 id="s-tipografia">Tipografía</h2>
+      <div class="type-sample">
+        <h1>Título uno: la caja con nombre</h1>
+        <h2>Título dos: guardar un dato</h2>
+        <h3>Título tres: leer y mostrar</h3>
+        <h4>Título cuatro: paso a paso</h4>
+        <p>Una variable es como una caja con una etiqueta: guarda un dato y le pones un nombre para encontrarlo después. Atkinson Hyperlegible distingue bien letras parecidas como I, l y 1.</p>
+        <p class="muted">Texto secundario para aclaraciones y datos de apoyo.</p>
+        <pre><code>Definir edad Como Entero;
+Leer edad;
+Escribir "Tienes ", edad, " años";</code></pre>
+      </div>
+    </section>
+
+    <section class="sg-section" aria-labelledby="s-botones">
+      <h2 id="s-botones">Botones</h2>
+      <div class="cluster">
+        <button class="btn btn--primary" type="button"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-play"/></svg>Continuar</button>
+        <button class="btn" type="button"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-replay"/></svg>Intentar otra vez</button>
+        <button class="btn btn--ghost" type="button">Ahora no</button>
+        <button class="btn" type="button" disabled><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-lock"/></svg>Bloqueado</button>
+      </div>
+      <button class="btn btn--primary btn--large btn--block" type="button">Seguir a la siguiente pantalla</button>
+    </section>
+
+    <section class="sg-section" aria-labelledby="s-tarjetas">
+      <h2 id="s-tarjetas">Tarjetas</h2>
+      <div class="sg-grid">
+        <article class="card card--toned tone-variable"><h3 class="card__title"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-variable"/></svg>Variable</h3><p>Una idea por pantalla, con su color e icono de siempre.</p><p class="card__meta">Ejemplo de tarjeta de concepto</p></article>
+        <article class="card card--toned tone-output"><h3 class="card__title"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-output"/></svg>Salida</h3><p>Una idea por pantalla, con su color e icono de siempre.</p><p class="card__meta">Ejemplo de tarjeta de concepto</p></article>
+        <article class="card card--toned tone-loop"><h3 class="card__title"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-loop"/></svg>Repetición</h3><p>Una idea por pantalla, con su color e icono de siempre.</p><p class="card__meta">Ejemplo de tarjeta de concepto</p></article>
+      </div>
+    </section>
+
+    <section class="sg-section" aria-labelledby="s-progreso">
+      <h2 id="s-progreso">Barra de progreso</h2>
+      <div class="progress-row">
+        <div class="progress-row__label"><span>Misión 1: Cajas y etiquetas</span><span>3 de 8</span></div>
+        <progress class="progress" value="3" max="8" aria-label="Progreso de la misión 1: 3 de 8 pantallas">3 de 8</progress>
+      </div>
+      <div class="progress-row tone-output">
+        <div class="progress-row__label"><span>Con el color de un concepto</span><span>6 de 8</span></div>
+        <progress class="progress" value="6" max="8" aria-label="Progreso con color de concepto: 6 de 8">6 de 8</progress>
+      </div>
+    </section>
+
+    <section class="sg-section" aria-labelledby="s-avisos">
+      <h2 id="s-avisos">Avisos y pista</h2>
+      <div class="notice"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-info"/></svg><div><span class="notice__title">Dato útil</span>Puedes intentarlo las veces que quieras. Aquí no hay vidas.</div></div>
+      <div class="notice notice--ok"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-check"/></svg><div><span class="notice__title">¡Lo lograste!</span>Tu programa mostró el resultado esperado.</div></div>
+      <div class="notice notice--warn"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-warning"/></svg><div><span class="notice__title">Falta algo</span>Revisa que cada línea termine con punto y coma.</div></div>
+      <details class="panel hint">
+        <summary><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-hint"/></svg>¿Quieres una pista?<svg class="icon panel__chevron" aria-hidden="true"><use href="assets/icons/sprite.svg#i-chevron-down"/></svg></summary>
+        <div class="panel__content"><p>Piensa en la caja: primero le pones nombre y después guardas algo dentro.</p></div>
+      </details>
+    </section>
+
+    <section class="sg-section" aria-labelledby="s-panel">
+      <h2 id="s-panel">Panel plegable</h2>
+      <details class="panel">
+        <summary>¿Qué es una variable?<svg class="icon panel__chevron" aria-hidden="true"><use href="assets/icons/sprite.svg#i-chevron-down"/></svg></summary>
+        <div class="panel__content"><p>Un espacio con nombre donde el programa guarda un dato mientras trabaja.</p></div>
+      </details>
+    </section>
+
+    <section class="sg-section" aria-labelledby="s-pestanas">
+      <h2 id="s-pestanas">Pestañas</h2>
+      <div class="tabs" data-tabs>
+        <div class="tabs__list" role="tablist" aria-label="Ejemplo de pestañas">
+          <button class="tabs__tab" role="tab" type="button" id="tab-codigo" aria-controls="panel-codigo" aria-selected="true">Código</button>
+          <button class="tabs__tab" role="tab" type="button" id="tab-diagrama" aria-controls="panel-diagrama" aria-selected="false">Diagrama</button>
+          <button class="tabs__tab" role="tab" type="button" id="tab-resultado" aria-controls="panel-resultado" aria-selected="false">Resultado</button>
+        </div>
+        <div class="tabs__panel" role="tabpanel" id="panel-codigo" aria-labelledby="tab-codigo"><p>Aquí va el programa escrito. Usa las flechas del teclado para cambiar de pestaña.</p></div>
+        <div class="tabs__panel" role="tabpanel" id="panel-diagrama" aria-labelledby="tab-diagrama" hidden><p>Aquí va el mismo programa dibujado como diagrama de flujo.</p></div>
+        <div class="tabs__panel" role="tabpanel" id="panel-resultado" aria-labelledby="tab-resultado" hidden><p>Aquí se ve lo que el programa muestra al ejecutarse.</p></div>
+      </div>
+    </section>
+
+    <section class="sg-section" aria-labelledby="s-campo">
+      <h2 id="s-campo">Campo de texto</h2>
+      <div class="sg-demo stack">
+        <div class="field">
+          <label class="field__label" for="f-nombre">Nombre de la variable</label>
+          <input class="input input--code" id="f-nombre" type="text" placeholder="edad" autocomplete="off" spellcheck="false" aria-describedby="f-nombre-ayuda">
+          <span class="field__help" id="f-nombre-ayuda">Sin espacios ni tildes. Por ejemplo: edad, precio_total.</span>
+        </div>
+        <div class="field">
+          <label class="field__label" for="f-error">Campo con algo que corregir</label>
+          <input class="input input--code" id="f-error" type="text" value="mi edad" aria-invalid="true" aria-describedby="f-error-msg">
+          <span class="field__error" id="f-error-msg"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-warning"/></svg>El nombre no puede tener espacios. Prueba con mi_edad.</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="sg-section" aria-labelledby="s-modal">
+      <h2 id="s-modal">Ventana modal</h2>
+      <button class="btn" type="button" data-open-modal="demo-modal">Abrir ventana de ejemplo</button>
+      <dialog class="modal" id="demo-modal" aria-labelledby="demo-modal-title">
+        <div class="modal__body">
+          <h3 class="modal__title" id="demo-modal-title">¿Guardar y salir?</h3>
+          <p>Tu avance queda guardado en este dispositivo. Puedes volver cuando quieras.</p>
+          <div class="modal__actions">
+            <button class="btn btn--ghost" type="button" data-close-modal>Seguir jugando</button>
+            <button class="btn btn--primary" type="button" data-close-modal>Guardar y salir</button>
+          </div>
+        </div>
+      </dialog>
+    </section>
+
+    <section class="sg-section" aria-labelledby="s-iconos">
+      <h2 id="s-iconos">Iconos</h2>
+      <div class="sg-grid">
+        <div class="icon-cell"><svg class="icon icon--lg" aria-hidden="true"><use href="assets/icons/sprite.svg#i-variable"/></svg><span>variable</span></div>
+        <div class="icon-cell"><svg class="icon icon--lg" aria-hidden="true"><use href="assets/icons/sprite.svg#i-input"/></svg><span>input</span></div>
+        <div class="icon-cell"><svg class="icon icon--lg" aria-hidden="true"><use href="assets/icons/sprite.svg#i-output"/></svg><span>output</span></div>
+        <div class="icon-cell"><svg class="icon icon--lg" aria-hidden="true"><use href="assets/icons/sprite.svg#i-operation"/></svg><span>operation</span></div>
+        <div class="icon-cell"><svg class="icon icon--lg" aria-hidden="true"><use href="assets/icons/sprite.svg#i-condition"/></svg><span>condition</span></div>
+        <div class="icon-cell"><svg class="icon icon--lg" aria-hidden="true"><use href="assets/icons/sprite.svg#i-loop"/></svg><span>loop</span></div>
+        <div class="icon-cell"><svg class="icon icon--lg" aria-hidden="true"><use href="assets/icons/sprite.svg#i-list"/></svg><span>list</span></div>
+        <div class="icon-cell"><svg class="icon icon--lg" aria-hidden="true"><use href="assets/icons/sprite.svg#i-function"/></svg><span>function</span></div>
+        <div class="icon-cell"><svg class="icon icon--lg" aria-hidden="true"><use href="assets/icons/sprite.svg#i-check"/></svg><span>check</span></div>
+        <div class="icon-cell"><svg class="icon icon--lg" aria-hidden="true"><use href="assets/icons/sprite.svg#i-close"/></svg><span>close</span></div>
+        <div class="icon-cell"><svg class="icon icon--lg" aria-hidden="true"><use href="assets/icons/sprite.svg#i-hint"/></svg><span>hint</span></div>
+        <div class="icon-cell"><svg class="icon icon--lg" aria-hidden="true"><use href="assets/icons/sprite.svg#i-info"/></svg><span>info</span></div>
+        <div class="icon-cell"><svg class="icon icon--lg" aria-hidden="true"><use href="assets/icons/sprite.svg#i-warning"/></svg><span>warning</span></div>
+        <div class="icon-cell"><svg class="icon icon--lg" aria-hidden="true"><use href="assets/icons/sprite.svg#i-lock"/></svg><span>lock</span></div>
+        <div class="icon-cell"><svg class="icon icon--lg" aria-hidden="true"><use href="assets/icons/sprite.svg#i-star"/></svg><span>star</span></div>
+        <div class="icon-cell"><svg class="icon icon--lg" aria-hidden="true"><use href="assets/icons/sprite.svg#i-play"/></svg><span>play</span></div>
+        <div class="icon-cell"><svg class="icon icon--lg" aria-hidden="true"><use href="assets/icons/sprite.svg#i-replay"/></svg><span>replay</span></div>
+        <div class="icon-cell"><svg class="icon icon--lg" aria-hidden="true"><use href="assets/icons/sprite.svg#i-chevron-down"/></svg><span>chevron-down</span></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="page">
+    <p class="muted">Aprende no está afiliada a PSeInt.</p>
+  </footer>
+</body>
+</html>

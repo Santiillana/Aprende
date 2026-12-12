@@ -1,0 +1,52 @@
+/* Ventana modal sobre el elemento nativo <dialog>: ya atrapa el foco y se cierra con Escape.
+   Se abre con showModal() (ver modal.js). */
+.modal {
+  width: calc(100% - var(--sp-5));
+  max-width: 32rem;
+  padding: 0;
+  color: var(--text);
+  background: var(--surface);
+  border: var(--bw-strong) solid var(--line-strong);
+  border-radius: var(--r-md);
+  box-shadow: 0 var(--sp-3) var(--sp-6) var(--shadow);
+}
+
+.modal:not([open]) {
+  display: none;
+}
+
+.modal[open] {
+  animation: modal-in var(--dur-base) var(--ease-out);
+}
+
+.modal::backdrop {
+  background: var(--overlay);
+}
+
+.modal__body {
+  display: grid;
+  gap: var(--sp-4);
+  padding: var(--sp-5);
+}
+
+.modal__title {
+  font-size: var(--fs-lg);
+}
+
+.modal__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: var(--sp-3);
+}
+
+@keyframes modal-in {
+  from {
+    opacity: 0;
+    transform: translateY(var(--sp-3));
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}

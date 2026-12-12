@@ -1,0 +1,104 @@
+/* Estilos solo de la página styleguide.html (la guía de estilo). No forma parte del juego. */
+html {
+  scroll-padding-top: 6rem;
+}
+
+.sg-bar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--bg);
+  border-bottom: var(--bw-strong) solid var(--line);
+}
+
+.sg-bar__inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-3);
+  width: 100%;
+  max-width: var(--page-max);
+  margin-inline: auto;
+  padding: var(--sp-3) var(--sp-4);
+}
+
+.sg-bar__title {
+  font-size: var(--fs-lg);
+  font-weight: var(--fw-bold);
+}
+
+.sg-section {
+  padding-top: var(--sp-6);
+}
+
+.sg-section > * + * {
+  margin-top: var(--sp-4);
+}
+
+.sg-section > h2 {
+  padding-bottom: var(--sp-2);
+  border-bottom: var(--bw) dashed var(--line);
+}
+
+.sg-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr));
+  gap: var(--sp-3);
+}
+
+.sg-demo {
+  padding: var(--sp-4);
+  background: var(--surface);
+  border: var(--bw) dashed var(--line);
+  border-radius: var(--r-md);
+}
+
+/* Muestras de color: el nombre del token va escrito para que se pueda ubicar en tokens.css. */
+.swatch {
+  display: grid;
+  gap: var(--sp-1);
+  padding: var(--sp-3);
+  font-size: var(--fs-xs);
+  background: var(--surface);
+  border: var(--bw) solid var(--line);
+  border-radius: var(--r-md);
+}
+
+.swatch__chip {
+  display: block;
+  height: 2.5rem;
+  background: var(--swatch);
+  border: var(--bw) solid var(--line-strong);
+  border-radius: var(--r-sm);
+}
+
+.swatch__name {
+  font-family: var(--font-mono);
+  font-weight: var(--fw-bold);
+}
+
+.swatch--bg { --swatch: var(--bg); }
+.swatch--surface { --swatch: var(--surface); }
+.swatch--surface-2 { --swatch: var(--surface-2); }
+.swatch--line { --swatch: var(--line); }
+.swatch--line-strong { --swatch: var(--line-strong); }
+.swatch--text { --swatch: var(--text); }
+.swatch--text-muted { --swatch: var(--text-muted); }
+.swatch--accent { --swatch: var(--accent); }
+
+.icon-cell {
+  display: grid;
+  justify-items: center;
+  gap: var(--sp-2);
+  padding: var(--sp-3);
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  background: var(--surface);
+  border: var(--bw) solid var(--line);
+  border-radius: var(--r-md);
+}
+
+.type-sample > * + * {
+  margin-top: var(--sp-2);
+}

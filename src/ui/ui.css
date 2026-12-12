@@ -1,0 +1,14 @@
+/* Punto de entrada del sistema de diseño: las páginas enlazan solo este archivo.
+   El orden importa: primero fuentes y tokens, luego la base y al final los componentes. */
+@import url('./fonts.css');
+@import url('./tokens.css');
+@import url('./base.css');
+@import url('./components/concept.css');
+@import url('./components/button.css');
+@import url('./components/card.css');
+@import url('./components/progress.css');
+@import url('./components/modal.css');
+@import url('./components/notice.css');
+@import url('./components/panel.css');
+@import url('./components/tabs.css');
+@import url('./components/field.css');

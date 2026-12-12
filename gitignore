@@ -1,0 +1,14 @@
+# Dependencias y compilaciones
+node_modules/
+_site/
+
+# Sistema operativo y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Registros y temporales
+*.log
+npm-debug.log*
+.env

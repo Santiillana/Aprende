@@ -5,7 +5,7 @@ import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 // Si más adelante se agregan archivos en la raíz (por ejemplo el service worker), se anotan aquí.
-const PUBLISHED = ['index.html', 'styleguide.html', 'src', 'content', 'assets'];
+const PUBLISHED = ['index.html', 'styleguide.html', 'styleguide-scenes.html', 'src', 'content', 'assets'];
 
 // Los .gitkeep y los README.md de cada carpeta son para quien trabaja en el repo, no para el sitio.
 const NOT_PUBLISHED = /(^|[\\/])(\.gitkeep|README\.md)$/;

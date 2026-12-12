@@ -1,0 +1,6 @@
+.lesson__bar { display: flex; gap: var(--sp-1); }
+.lesson__segment { flex: 1; height: var(--sp-2); border: var(--bw) dashed var(--line-strong); border-radius: var(--r-pill); }
+.lesson__segment.is-done { border-style: solid; border-color: var(--accent); background: var(--accent); }
+.lesson__text { font-size: var(--fs-xl); max-width: var(--measure); }
+.lesson__code { font-family: var(--font-mono); overflow-x: auto; padding: var(--sp-3); background: var(--surface-2); }
+.lesson__nav { justify-content: space-between; }

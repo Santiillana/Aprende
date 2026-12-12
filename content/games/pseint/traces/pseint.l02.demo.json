@@ -1,0 +1,128 @@
+{
+ "schemaVersion": 1,
+ "id": "pseint.l02.demo",
+ "program": [
+  "Algoritmo Precio",
+  "Definir precio Como Entero",
+  "precio <- 3500",
+  "Escribir precio",
+  "precio <- 4000",
+  "Escribir precio",
+  "FinAlgoritmo"
+ ],
+ "programHash": "manual",
+ "steps": [
+  {
+   "i": 0,
+   "line": 1,
+   "event": "loop",
+   "memory": {},
+   "output": null,
+   "narration": "Empieza el programa."
+  },
+  {
+   "i": 1,
+   "line": 2,
+   "event": "assign",
+   "memory": {},
+   "output": null,
+   "narration": "Aparece el casillero precio."
+  },
+  {
+   "i": 2,
+   "line": 2,
+   "event": "assign",
+   "memory": {},
+   "output": null,
+   "narration": "Todavía está vacío."
+  },
+  {
+   "i": 3,
+   "line": 3,
+   "event": "assign",
+   "memory": {},
+   "output": null,
+   "narration": "Llega el 3500."
+  },
+  {
+   "i": 4,
+   "line": 3,
+   "event": "assign",
+   "memory": {
+    "precio": 3500
+   },
+   "output": null,
+   "narration": "El 3500 queda guardado."
+  },
+  {
+   "i": 5,
+   "line": 4,
+   "event": "write",
+   "memory": {
+    "precio": 3500
+   },
+   "output": null,
+   "narration": "Vamos a mostrar el precio."
+  },
+  {
+   "i": 6,
+   "line": 4,
+   "event": "write",
+   "memory": {
+    "precio": 3500
+   },
+   "output": "3500",
+   "narration": "La pantalla muestra 3500."
+  },
+  {
+   "i": 7,
+   "line": 5,
+   "event": "assign",
+   "memory": {
+    "precio": 3500
+   },
+   "output": null,
+   "narration": "Llega el 4000."
+  },
+  {
+   "i": 8,
+   "line": 5,
+   "event": "assign",
+   "memory": {
+    "precio": 4000
+   },
+   "output": null,
+   "narration": "Sale el 3500 y entra el 4000."
+  },
+  {
+   "i": 9,
+   "line": 6,
+   "event": "write",
+   "memory": {
+    "precio": 4000
+   },
+   "output": null,
+   "narration": "Otra vez a mostrar."
+  },
+  {
+   "i": 10,
+   "line": 6,
+   "event": "write",
+   "memory": {
+    "precio": 4000
+   },
+   "output": "4000",
+   "narration": "La pantalla muestra 4000."
+  },
+  {
+   "i": 11,
+   "line": 7,
+   "event": "end",
+   "memory": {
+    "precio": 4000
+   },
+   "output": null,
+   "narration": "Fin del programa."
+  }
+ ]
+}

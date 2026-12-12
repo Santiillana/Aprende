@@ -1,0 +1,11 @@
+.scene { width: 100%; max-height: 50vh; }
+.scene__box { fill: var(--surface); stroke: var(--line-strong); stroke-width: 2; }
+.scene__actor--casillero .scene__box, .scene__actor--etiqueta .scene__box { stroke: var(--c-variable); }
+.scene__text { fill: var(--text); font-family: var(--font-mono); text-anchor: middle; }
+.scene__old { fill: var(--text-muted); text-decoration: line-through; }
+.scene__arrow { fill: var(--accent); }
+.is-highlighted .scene__box { stroke-width: 5; }
+.is-done .scene__box { fill: var(--ok-soft); stroke: var(--ok); }
+.is-off { opacity: 0.35; }
+.scene__panel--console { font-family: var(--font-mono); white-space: pre-wrap; background: var(--surface-2); padding: var(--sp-3); }
+.scene [hidden] { display: none; }

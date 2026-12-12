@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Núcleo de la aplicación (M02) · demo</title>
+  <link rel="stylesheet" href="../src/ui/tokens.css">
+  <link rel="stylesheet" href="../src/ui/base.css">
+  <link rel="stylesheet" href="./core-demo.css">
+</head>
+<body>
+  <main id="main" class="demo-page">
+    <h1 id="title">Núcleo de la aplicación · demo del M02</h1>
+    <p>Prueba de humo en el navegador: cada tarjeta usa una pieza del núcleo (<code>src/core/</code>).
+      Modo actual: <strong id="mode"></strong>.</p>
+
+    <div class="demo-grid">
+      <section class="card" aria-labelledby="h-bus">
+        <h2 id="h-bus">1 · Bus de eventos</h2>
+        <p>Solo acepta los 14 eventos del catálogo. En desarrollo, un error de contrato lanza.</p>
+        <div class="demo-actions">
+          <button class="btn" type="button" id="bus-ok">Emitir lesson:start</button>
+          <button class="btn" type="button" id="bus-unknown">Evento fuera del catálogo</button>
+          <button class="btn" type="button" id="bus-missing">Dato incompleto</button>
+        </div>
+        <pre id="bus-log" class="demo-log" aria-live="off"></pre>
+      </section>
+
+      <section class="card" aria-labelledby="h-store">
+        <h2 id="h-store">2 · Estado (store)</h2>
+        <p>Contador: <strong id="store-count">0</strong> (lo pinta un <code>watch</code>).</p>
+        <div class="demo-actions">
+          <button class="btn" type="button" id="store-inc">Sumar 1</button>
+          <button class="btn" type="button" id="store-reset">Reiniciar</button>
+          <button class="btn" type="button" id="store-mutate">Intentar modificarlo desde fuera</button>
+        </div>
+        <pre id="store-state" class="demo-log"></pre>
+        <pre id="store-log" class="demo-log" aria-live="off"></pre>
+      </section>
+
+      <section class="card" aria-labelledby="h-storage">
+        <h2 id="h-storage">3 · Guardado (storage)</h2>
+        <label for="storage-kind">Almacén</label>
+        <select id="storage-kind">
+          <option value="real">localStorage del navegador</option>
+          <option value="none">Sin localStorage (memoria temporal)</option>
+          <option value="quota">Con la cuota llena</option>
+        </select>
+        <p id="storage-notice" class="demo-notice" role="status"></p>
+        <div class="demo-actions">
+          <button class="btn" type="button" id="storage-save">Guardar</button>
+          <button class="btn" type="button" id="storage-load">Leer</button>
+          <button class="btn" type="button" id="storage-remove">Borrar</button>
+        </div>
+        <pre id="storage-log" class="demo-log" aria-live="off"></pre>
+      </section>
+
+      <section class="card" aria-labelledby="h-router">
+        <h2 id="h-router">4 · Rutas (router)</h2>
+        <ul class="demo-links">
+          <li><a href="#/">Inicio</a></li>
+          <li><a href="#/mapa">Mapa</a></li>
+          <li><a href="#/leccion/pseint.l02.variables?pantalla=3">Lección con id que lleva puntos</a></li>
+          <li><a href="#/no-existe">Una ruta que no existe</a></li>
+        </ul>
+        <pre id="route" class="demo-log"></pre>
+      </section>
+
+      <section class="card" aria-labelledby="h-a11y">
+        <h2 id="h-a11y">5 · Accesibilidad</h2>
+        <div class="demo-actions">
+          <button class="btn" type="button" id="a11y-announce">Anunciar a lector de pantalla</button>
+          <button class="btn" type="button" id="a11y-focus">Mover el foco al título</button>
+        </div>
+        <label for="a11y-motion">Movimiento</label>
+        <select id="a11y-motion">
+          <option value="system">Seguir al sistema</option>
+          <option value="reduce">Reducir</option>
+          <option value="full">Completo</option>
+        </select>
+        <p>Reducir movimiento: <strong id="a11y-state"></strong></p>
+        <pre id="a11y-log" class="demo-log" aria-live="off"></pre>
+      </section>
+    </div>
+  </main>
+  <script type="module" src="./core-demo.js"></script>
+</body>
+</html>
